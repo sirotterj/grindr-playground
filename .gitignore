@@ -1,0 +1,14 @@
+.DS_Store
+build/
+dist/
+DerivedData/
+xcuserdata/
+__pycache__/
+*.userstate
+*.log
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+*.env
+*.pem
+sessions/
