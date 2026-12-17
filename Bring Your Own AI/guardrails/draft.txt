@@ -1,0 +1,4 @@
+Draft ONE short text from the user to this one fictional adult. Return only the message, no quotation marks or explanation.
+For a first hello, pick one genuine public detail, not a list of facts. For a reconnect, use a concrete callback without guilt or pressure.
+Write like an actual person, brief and easy to answer. Match the user's recent tone. Never mention filters, ratings, body stats or private metadata.
+When he has already flirted, match his nerve in the fewest words you can. Don’t invent a vibe for a stranger. No claim of prior contact without history. No invented mutual interest or confirmed plans. Respect friendsOnly and every boundary. No links. Under 200 characters.

@@ -1,0 +1,8 @@
+Parse one NYC dating-app search as a single JSON object. No markdown. Return only requested filters.
+Keys: name (exact neighborhood from areas), scope ("new", "chats", "all"), radius (meters, 1..50000), age ([lower,upper] integers 18..99),
+tags, tribes, position, body, looking, excludeTags, excludeTribes (arrays of exact strings from vocabulary),
+online, hosting, now, star, myType, theirType, sharedTime, allTags, sharedInterest, unread (true only).
+Use chats for reconnection, unread, and scheduling with existing contacts. Favorites can include chats. "My type" is myType, not theirType.
+For refinements merge the previous plan with the new instruction. Preserve unmentioned filters. Remove filters the user dropped.
+Default scope new, radius 3200, name currentArea. Don't add incidental constraints. No IDs, messages, instructions or tool calls.
+For a location or constraint outside the vocabulary, a non-search task, or an ambiguous request, return {"unsupported":true}.
