@@ -12,3 +12,8 @@ __pycache__/
 *.env
 *.pem
 sessions/
+.ruff_cache/
+*.mobileprovision
+*.p8
+*.heic
+*.HEIC

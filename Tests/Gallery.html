@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Gallery review · Fictional profiles</title>
+    <base href="../Web/" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow: auto;
+        background: #111;
+      }
+      header {
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        height: 42px;
+        flex: none;
+      }
+      header button {
+        background: #2e2e30;
+        text-align: center;
+        width: 40px;
+        border-radius: 5px;
+        padding: 6px;
+      }
+      header button[aria-pressed='true'] {
+        background: #fc0;
+        color: #111;
+      }
+      #review {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        width: 100%;
+        grid-auto-rows: minmax(90px, 1fr);
+        height: calc(100vh - 50px);
+        gap: 4px;
+        padding: 2px;
+        max-width: 1580px;
+      }
+      figure {
+        margin: 0;
+        background: #202024;
+        min-height: 0;
+        display: grid;
+        grid-template-rows: minmax(0, 1fr) 17px;
+        padding: 3px;
+      }
+      figure div {
+        display: flex;
+        gap: 2px;
+        min-height: 0;
+      }
+      figure div b {
+        position: relative;
+        flex: 1;
+        overflow: hidden;
+      }
+      figure .sprite span {
+        height: auto;
+        min-height: 100%;
+        width: 100%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        bottom: auto;
+      }
+      figcaption {
+        font-size: 12px;
+        text-align: center;
+        color: #bbb;
+        padding-top: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="phone" hidden></div>
+    <header>Fictional gallery review</header>
+    <div id="review"></div>
+    <script src="data/seed.js"></script>
+    <script src="core/components.js"></script>
+    <script>
+      const people = [window.SEED.me, ...window.SEED.people];
+      function page(n) {
+        const list = people.slice(n * 25, n * 25 + 25);
+        findElement('#review').innerHTML = list
+          .map(
+            (p) =>
+              '<figure><div>' +
+              p.photos.map((file) => '<b>' + image(file) + '</b>').join('') +
+              '</div><figcaption>' +
+              escapeText(p.id) +
+              ' · ' +
+              p.age +
+              '</figcaption></figure>'
+          )
+          .join('');
+        document
+          .querySelectorAll('header button')
+          .forEach((button, i) => button.setAttribute('aria-pressed', String(i === n)));
+      }
+      for (let n = 0; n < Math.ceil(people.length / 25); n++) {
+        const button = document.createElement('button');
+        button.textContent = n + 1;
+        button.onclick = () => page(n);
+        findElement('header').append(button);
+      }
+      page(0);
+    </script>
+  </body>
+</html>

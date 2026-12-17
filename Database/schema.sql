@@ -1,5 +1,5 @@
 PRAGMA foreign_keys = ON;
-PRAGMA user_version = 1;
+PRAGMA user_version = 2;
 -- One atomic document per demo. The views always reflect the current session.
 CREATE TABLE sessions (
   id INTEGER PRIMARY KEY CHECK (id=1),
@@ -8,11 +8,24 @@ CREATE TABLE sessions (
     AND json_extract(body,'$.me.age') >= 18),
   updated_at TEXT DEFAULT CURRENT_TIMESTAMP
 );
+-- The first launch has a complete snapshot. Later writes store only the
+-- owner's edits. A stable cast keeps the same views useful in either state.
+CREATE TABLE cast_defaults (
+  id TEXT PRIMARY KEY,
+  data TEXT NOT NULL CHECK (json_valid(data))
+);
 CREATE VIEW profiles AS
- SELECT 'me' id, json_extract(body,'$.me.name') name, json_extract(body,'$.me.age') age,
- json_extract(body,'$.me') data FROM sessions
- UNION ALL SELECT json_extract(p.value,'$.id'),json_extract(p.value,'$.name'),
- json_extract(p.value,'$.age'),p.value FROM sessions,json_each(body,'$.people') p;
+ WITH cast_rows(data) AS (
+   SELECT json_extract(body,'$.me') FROM sessions
+   UNION ALL
+   SELECT p.value FROM sessions, json_each(body,'$.people') p
+   UNION ALL
+   SELECT json_patch(c.data, coalesce(json_extract(s.body,'$.castChanges.' || c.id),'{}'))
+   FROM cast_defaults c CROSS JOIN sessions s
+   WHERE json_type(s.body,'$.people') IS NULL
+ )
+ SELECT json_extract(data,'$.id') id, json_extract(data,'$.name') name,
+        json_extract(data,'$.age') age, data FROM cast_rows;
 CREATE VIEW photos AS SELECT profiles.id profile_id, item.key ordinal, item.value asset
  FROM profiles,json_each(data,'$.photos') item;
 CREATE VIEW conversations AS SELECT t.key thread_id,json_extract(t.value,'$.unread') unread,

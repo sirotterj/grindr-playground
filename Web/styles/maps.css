@@ -1,0 +1,339 @@
+/* The map fills the available region. Labels and photos are separate touch targets. */
+.worldMap,
+.mapLayer,
+.nycMap {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.worldMap {
+  background: #35465d;
+  overflow: hidden;
+  touch-action: none;
+  isolation: isolate;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.nycMap,
+.mapLayer {
+  pointer-events: none;
+}
+.worldMap button {
+  pointer-events: auto;
+  touch-action: none;
+}
+.worldMap .mapCredit,
+.mapCard .mapCredit {
+  position: absolute;
+  left: 10px;
+  right: auto;
+  bottom: 7px;
+  font-size: 9px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #e1e6ee;
+  text-shadow: 0 1px 3px #111a;
+  background: #1523369c;
+  padding: 1px 5px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+#screen.location {
+  padding: 0;
+  margin: 0;
+  background: #35465d;
+  border-radius: 0;
+  height: 100%;
+  display: block;
+}
+.location .mapCredit {
+  bottom: calc(var(--pad) + 9px);
+}
+.mapClose,
+.mapTarget {
+  position: absolute;
+  right: 16px;
+  background: black;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  z-index: 4;
+}
+.mapClose {
+  top: calc(var(--top) + 22px);
+}
+.mapCursor,
+.warmth,
+.hood,
+.mapPerson {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+.mapCursor {
+  border: 3px solid var(--gold);
+  height: 24px;
+  width: 24px;
+  background: #49a6b6;
+  border-radius: 50%;
+  pointer-events: none;
+  box-shadow: 0 0 0 1px #fff4;
+}
+.warmth {
+  width: 99px;
+  height: 86px;
+  background: radial-gradient(
+    ellipse,
+    #ffae92b7,
+    rgba(253, 140, 185, 0.5) 24%,
+    #a44ee245 48%,
+    transparent 72%
+  );
+  filter: blur(6px);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.hood {
+  font-size: 14px;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.hood i,
+.hood span {
+  font-style: normal;
+  background: #171719f2;
+  line-height: 18px;
+  border-radius: 9px;
+  padding: 4px 8px;
+  color: white;
+}
+.hood i {
+  height: 32px;
+  min-width: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  font-size: 13px;
+}
+.hood.chosen span {
+  color: black;
+  background: var(--gold);
+}
+.mapSearch {
+  position: absolute;
+  inset: auto 16px calc(var(--pad) + 32px);
+}
+.mapSearch > div,
+.findLocation {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+.mapSearch > div > button,
+.findLocation > * {
+  height: 48px;
+  background: black;
+  color: var(--gray);
+  width: 48px;
+  border-radius: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.mapSearch > div > button:first-child,
+.findLocation input {
+  flex: 1;
+  justify-content: flex-start;
+  padding: 0 18px;
+}
+.mapSearch .cta.secondary {
+  background: #202022;
+  color: #efeff1;
+}
+.findLocation {
+  padding: 6px 16px 0;
+}
+.findLocation > * {
+  background: var(--dark);
+}
+.findLocation button {
+  flex: none;
+}
+#localList .row {
+  background: #000;
+}
+#localList .row:before {
+  display: none;
+}
+
+.now:has(.showMap) .nowhead,
+.now:has(.showMap) > .rail {
+  z-index: 3;
+  position: relative;
+}
+.now .nowhead {
+  padding: 8px 16px 13px;
+  height: 57px;
+  flex-shrink: 0;
+}
+.now .nowhead h1 {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  text-shadow: 0 1px 8px #0008;
+}
+.now .nowhead > div {
+  border-radius: 30px;
+  background: black;
+  gap: 1px;
+  padding: 2px;
+}
+.now .nowhead .icon {
+  min-width: 32px;
+  min-height: 32px;
+  width: 33px;
+  height: 32px;
+}
+.now .nowhead .icon svg {
+  width: 18px;
+  height: 18px;
+}
+.now:has(.showMap) > .rail .chip:not(.selected) {
+  background: #000;
+}
+#screen .nowBody.showMap {
+  position: absolute;
+  inset: var(--top) 0 var(--nav);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.showMap .worldMap:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#0008, transparent 16%, transparent 78%, #0002);
+  pointer-events: none;
+}
+.mapPerson {
+  width: 68px;
+  height: 68px;
+  background: #333b48;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 2px solid #283246;
+  box-shadow: 0 1px 3px #161e2b4d;
+}
+.mapPerson > span:last-child {
+  position: absolute;
+  bottom: -2px;
+  right: 0;
+  padding: 3px 4px;
+  background: #293246;
+  border-radius: 13px;
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  color: var(--purple);
+}
+.mapPerson .online {
+  width: 9px;
+  height: 9px;
+  margin: 0;
+}
+.mapPerson > span:empty {
+  display: none;
+}
+.mapPerson .ic {
+  width: 12px;
+  height: 12px;
+}
+.showMap .mapTarget {
+  bottom: 88px;
+  height: 48px;
+  width: 48px;
+  right: 15px;
+}
+.now .floats {
+  right: 15px;
+  bottom: calc(var(--nav) + 24px);
+}
+.now .purpleJoin.float {
+  background: #000;
+  height: 48px;
+  padding: 0 0 0 20px;
+  gap: 10px;
+  min-width: 0;
+  text-align: center;
+  font-size: 16px;
+}
+.now .purpleJoin .ic {
+  width: 48px;
+  height: 48px;
+  color: white;
+  background: var(--purple);
+  border-radius: 50%;
+  padding: 11px;
+}
+.liveJoins {
+  position: absolute;
+  left: 16px;
+  bottom: 36px;
+  display: grid;
+  justify-items: start;
+  gap: 7px;
+  pointer-events: none;
+}
+.liveJoins button {
+  max-width: 216px;
+  padding: 2px 14px 2px 2px;
+  display: flex;
+  gap: 8px;
+  font-size: 13px;
+  align-items: center;
+  background: #181b21ea;
+  border-radius: 24px;
+  pointer-events: auto;
+  animation: arrive 0.45s;
+}
+.liveJoins button:first-child {
+  opacity: 0.35;
+}
+.liveJoins button:nth-child(2) {
+  opacity: 0.65;
+}
+.mapEmpty {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  padding: 14px;
+  border-radius: 24px;
+  white-space: nowrap;
+}
+.mapCard {
+  background: #35465d;
+}
+.mapCard .nycMap {
+  display: block;
+}
+.mapCard .mapCredit {
+  font-size: 8px;
+  left: 4px;
+  bottom: 4px;
+}
+
+.now:has(.showMap) > nav {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 6;
+}
+.now .purpleJoin.float:has(.ic:only-child) {
+  padding: 0;
+}

@@ -1,0 +1,1256 @@
+/* Shared surfaces for the optional interaction studies. */
+.trialHint {
+  display: block;
+  font-size: 14px;
+  line-height: 1.38;
+  color: #afafb7;
+  padding: 11px 21px;
+}
+button.trialHint.gold {
+  color: var(--gold);
+  font-weight: 550;
+}
+.trialRow,
+.trialRow > button,
+.contactRow,
+.intentRow,
+.slot,
+.introPerson,
+.sceneHead,
+.fitReason,
+.pickTogether,
+.trialChat,
+.trialChat button,
+.sceneButtons,
+.sceneButtons button {
+  display: flex;
+  align-items: center;
+}
+.trialIntro,
+.trialHelp {
+  margin: 0 20px;
+}
+.trialIntro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 2px;
+}
+.trialIntro b {
+  font-size: 19px;
+  letter-spacing: -0.4px;
+}
+.trialIntro span {
+  color: #b3b3bc;
+  font-size: 12px;
+  font-weight: 500;
+}
+.trialHelp {
+  color: #b4b4bc;
+  padding: 4px 0 12px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.trialGroup {
+  padding: 0 20px;
+}
+.trialGroup h3 {
+  display: flex;
+  align-items: center;
+  margin: 0 -20px;
+  padding: 0 20px;
+  min-height: 34px;
+  background: #151517;
+  color: #b3b3bc;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.5px;
+  font-weight: 650;
+}
+.trialGroup h3 span {
+  margin-right: 11px;
+  padding-right: 11px;
+  border-right: 1px solid #1a0d0640;
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+}
+.trialGroup h3:has(span) {
+  text-transform: none;
+  color: #190f07;
+  background: #ff962e;
+  letter-spacing: -0.18px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.trialRow {
+  gap: 13px;
+}
+.trialRow + .trialRow {
+  border-top: 1px solid #ffffff12;
+}
+.trialRow > button {
+  min-height: 55px;
+  gap: 11px;
+  padding: 6px 0;
+}
+.trialCopy {
+  min-width: 0;
+  flex: 1;
+}
+.experimentSheet .trialHint {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 20px 8px;
+}
+
+.trialRow > button:first-child,
+.contactRow span:not(.avatar, .tryFace),
+.intentRow > span,
+.sceneHead > span:not(.tryFace) {
+  flex: 1;
+  min-width: 0;
+}
+.trialRow > button:first-child > .ic:first-child,
+.fitReason > .ic,
+.sceneHead .gold,
+.agentOrder small {
+  color: var(--gold);
+}
+.trialRow b,
+.intentRow b,
+.contactRow b {
+  font-weight: 600;
+  font-size: 16px;
+}
+.trialRow small,
+.intentRow small,
+.contactRow small,
+.sceneHead small {
+  display: block;
+  color: #aaaab2;
+  margin-top: 3px;
+  line-height: 1.25;
+  font-size: 13px;
+}
+.experimentSheet footer {
+  padding-top: 8px;
+}
+.tryCopy {
+  margin: 10px 21px 15px;
+}
+.tryCopy h2 {
+  font-size: 23px;
+  line-height: 1.17;
+}
+.tryCopy p {
+  font-size: 15px;
+  color: #babac3;
+  margin-top: 7px;
+}
+.contactRow {
+  width: 100%;
+  padding: 10px 22px;
+  gap: 15px;
+  border-top: 1px solid #ffffff0e;
+}
+.contactRow > .ic {
+  margin-left: auto;
+}
+.tryFace {
+  display: inline-flex;
+  position: relative;
+  flex: none;
+}
+.tryFace > .online {
+  position: absolute;
+  right: 1px;
+  bottom: 1px;
+  margin: 0;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--dark);
+}
+.twinHeads,
+.introPerson {
+  display: flex;
+  justify-content: center;
+  margin: 10px 20px 21px;
+}
+.twinHeads .tryFace + .tryFace {
+  margin-left: -12px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--dark);
+}
+.introPerson {
+  gap: 14px;
+}
+.trialChat {
+  flex: none;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 13px 17px;
+  z-index: 1;
+}
+.trialChat button,
+.pickTogether {
+  font-size: 14px;
+  white-space: nowrap;
+  gap: 6px;
+  border-radius: 24px;
+  background: #29292d;
+  padding: 8px 13px;
+  font-weight: 550;
+}
+.trialChat .ic,
+.pickTogether .ic {
+  color: var(--gold);
+}
+.fitReason {
+  width: 100%;
+  margin: 16px 0 6px;
+  padding: 13px 14px;
+  border-radius: 13px;
+  background: linear-gradient(110deg, #2a230f, #1b1a17);
+  box-shadow: inset 0 0 0 1px #ffcc002e;
+  font-size: 14px;
+  gap: 12px;
+}
+.fitReason > .ic:last-child {
+  margin-left: auto;
+  color: #ada99f;
+}
+.fitReason strong {
+  color: #ffda4a;
+  font-size: 15px;
+}
+.fitDetails,
+.fitDetails span {
+  display: flex;
+  align-items: center;
+}
+.fitDetails {
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  margin-top: 5px;
+  color: #e6e4df;
+}
+.fitDetails span {
+  gap: 4px;
+}
+.fitDetails .ic,
+.typeCaption > .ic {
+  color: var(--gold);
+}
+.pickTogether {
+  margin: 14px 0;
+}
+.typeCaption {
+  color: #c2c2c5;
+  padding: 0 16px 12px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+}
+.stickyFilters:has(.typeCaption) {
+  padding-bottom: 0;
+}
+.stickyFilters .typeCaption {
+  margin-top: 13px;
+}
+.trialLabel {
+  color: var(--gold) !important;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.intentList,
+.slots {
+  margin: 0 20px;
+  display: grid;
+  gap: 7px;
+}
+.intentRow,
+.slot {
+  padding: 13px 15px;
+  background: #303033;
+  min-height: 53px;
+  justify-content: space-between;
+  border-radius: 10px;
+}
+.intentRow.picked {
+  box-shadow: 0 0 0 1.5px #fc0 inset;
+  background: #383329;
+}
+.draftTrial {
+  padding: 6px 30px 18px;
+}
+.draftTrial .bubble,
+.demoMessages .bubble {
+  position: relative;
+}
+.dayStrip {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  margin: 12px 18px;
+}
+.laterDate,
+.laterClock {
+  padding: 0 20px;
+  color: #b8b7bf;
+  font-size: 14px;
+}
+.laterDate {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 9px;
+}
+.laterDate strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.laterClock {
+  margin: 11px 0 5px;
+}
+.dayStrip button {
+  background: #303033;
+  display: grid;
+  text-align: center;
+  justify-items: center;
+  padding: 8px 0 5px;
+  gap: 3px;
+  border-radius: 10px;
+}
+.dayStrip button.focusDay {
+  background: var(--ink);
+  color: black;
+}
+.dayStrip small {
+  font-size: 12px;
+}
+.dayStrip strong {
+  font-size: 19px;
+}
+.dayStrip i {
+  height: 5px;
+  width: 5px;
+  border-radius: 50%;
+}
+.dayStrip i.marked {
+  background: var(--purple);
+}
+.tripForm {
+  padding: 4px 21px 12px;
+  display: grid;
+  gap: 13px;
+}
+.tripForm label,
+.tripForm b {
+  color: #bfbfc7;
+  font-size: 14px;
+  font-weight: 500;
+  min-width: 0;
+}
+.tripForm input {
+  display: block;
+  background: #343438;
+  color: white;
+  padding: 12px 10px;
+  margin-top: 6px;
+  border-radius: 9px;
+  min-height: 45px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.tripDates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 6px 0;
+}
+.tripPresets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.tripPresets .chip {
+  background: #38383d;
+  font-weight: 500;
+  font-size: 14px;
+  height: 32px;
+  padding: 0 13px;
+}
+.tripPresets .chip.selected {
+  background: var(--ink);
+  color: #101010;
+}
+.sceneHead {
+  gap: 10px;
+  padding: 6px 18px 9px 4px;
+}
+.sceneHead > .gold {
+  font-size: 15px;
+}
+.sceneTabs {
+  display: flex;
+  gap: 4px;
+  padding: 8px 15px 15px;
+}
+.sceneTabs button {
+  flex: 1;
+  white-space: nowrap;
+  background: #222225;
+  border-radius: 23px;
+  padding: 9px 4px;
+  font-size: 14px;
+  text-align: center;
+  font-weight: 550;
+}
+.sceneTabs .isPlaying {
+  background: white;
+  color: #121212;
+}
+.playProgress {
+  height: 2px;
+  background: #242424;
+}
+.playProgress i {
+  display: block;
+  background: var(--gold);
+  height: 100%;
+  transition: width 0.25s;
+}
+.agentOrder {
+  margin: 16px 19px 0;
+  padding: 14px 16px;
+  border-radius: 15px;
+  background: #202022;
+}
+.agentOrder small,
+.takeover b {
+  display: flex;
+  align-items: center;
+  font-weight: 650;
+  gap: 6px;
+}
+.agentOrder p {
+  font-size: 16px;
+  line-height: 1.32;
+  margin: 6px 0 9px;
+}
+.agentOrder em {
+  font-style: normal;
+  color: #aaaab5;
+  font-size: 13px;
+}
+.demoMessages {
+  padding: 18px 25px 8px;
+  gap: 12px;
+}
+.demoMessages .message {
+  gap: 5px;
+}
+.demoMessages .bubble {
+  padding: 10px 12px;
+  max-width: 90%;
+  line-height: 20px;
+}
+.demoMessages .arriving {
+  animation: appear 0.22s ease-out;
+}
+.demoMessages .typing {
+  font-size: 18px;
+  letter-spacing: 4px;
+  padding: 0 8px;
+}
+.agentDemo footer {
+  border-top: 1px solid var(--dark);
+  padding: 15px 18px var(--pad);
+}
+.sceneButtons {
+  justify-content: space-between;
+  gap: 8px;
+}
+.sceneButtons button {
+  padding: 10px 14px;
+  background: #252526;
+  border-radius: 22px;
+  gap: 5px;
+  font-size: 14px;
+}
+.takeover b {
+  font-size: 18px;
+  letter-spacing: -0.3px;
+}
+.takeover p {
+  color: #afafb4;
+  font-size: 14px;
+  margin: 4px 0 14px;
+}
+.quietEnd {
+  font-size: 14px;
+  text-align: center;
+  color: #b9b9c2;
+  width: 100%;
+  padding: 4px;
+}
+.handoff {
+  font-size: 15px;
+  padding: 0 12px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .demoMessages .arriving {
+    animation: none;
+  }
+  .playProgress i {
+    transition: none;
+  }
+}
+
+.cta:disabled {
+  background: #38383b;
+  color: #bcbcc5;
+  opacity: 1;
+  cursor: default;
+}
+.messages .date:not(:first-child) {
+  margin-top: 12px;
+}
+
+.sameShortcut {
+  justify-content: flex-end;
+  flex: none;
+  padding: 12px 17px 7px;
+}
+.sameShortcut button {
+  min-height: 36px;
+}
+.laterSheet .sheetbody {
+  min-height: 0;
+  height: 365px;
+}
+.laterSheet:has(.dayStrip) .sheetbody {
+  height: 385px;
+}
+.planHeading,
+.laterPeople,
+.laterTimes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 21px;
+}
+.planHeading {
+  justify-content: space-between;
+  font-size: 19px;
+}
+.planHeading button {
+  font-size: 15px;
+}
+.laterPeople,
+.laterTimes {
+  overflow-x: auto;
+}
+.laterPeople button {
+  flex: none;
+  display: grid;
+  width: 68px;
+  justify-items: center;
+  gap: 9px;
+  color: #c9c9cd;
+  font-size: 13px;
+}
+.laterPeople .chosen {
+  color: var(--gold);
+}
+.laterPeople .chosen .tryFace {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 50%;
+}
+.laterPeople button > span:last-child {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: 68px;
+}
+.laterTimes .chip {
+  font-size: 14px;
+}
+.planDraft {
+  display: block;
+  margin: 11px 21px 0;
+  font-size: 13px;
+  color: #bcbcc2;
+}
+.planDraft .ic {
+  color: var(--gold);
+  vertical-align: middle;
+  margin-right: 3px;
+}
+.planDraft textarea {
+  display: block;
+  background: #303034;
+  margin-top: 9px;
+  color: white;
+  padding: 13px 14px;
+  font: inherit;
+  font-size: 17px;
+  line-height: 1.34;
+  width: 100%;
+  height: 98px;
+  resize: none;
+  border-radius: 12px;
+}
+.laterSheet .slot:disabled {
+  opacity: 0.38;
+}
+.laterSheet .quietEnd {
+  height: 32px;
+  width: 100%;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.laterSheet .slots {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.laterSheet .slot {
+  font-size: 15px;
+}
+.chatPrompt {
+  flex: none;
+  align-self: stretch;
+  background: #202023;
+  border-radius: 17px;
+  margin: 7px 0 4px;
+  padding: 15px;
+}
+.chatPrompt strong {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  color: var(--gold);
+}
+.chatPrompt p {
+  font-size: 16px;
+  line-height: 1.3;
+  margin: 9px 0 13px;
+}
+.chatPrompt > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.chatPrompt button {
+  background: var(--gold);
+  color: black;
+  font-weight: 600;
+  border-radius: 19px;
+  font-size: 14px;
+  padding: 10px 16px;
+}
+.chatPrompt button.promptSkip {
+  background: #353538;
+  color: white;
+}
+.pairBar,
+.pairBar button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pairBar {
+  margin: 0 14px 8px;
+  background: #282619;
+  border-radius: 14px;
+  padding: 8px 12px;
+  justify-content: space-between;
+}
+.pairBar b,
+.pairBar small {
+  display: block;
+}
+.pairBar b {
+  font-size: 15px;
+}
+.pairBar small {
+  font-size: 12px;
+  color: #cac9c3;
+  margin-top: 2px;
+}
+.pairBar button.gold {
+  min-height: 38px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.jointTile {
+  position: relative;
+}
+.jointTile .recentMark {
+  display: none;
+}
+.jointMark {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  display: grid;
+  place-items: center;
+  color: #ffcf16;
+  background: #101011de;
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  z-index: 2;
+}
+.jointMark.picked {
+  background: #1d140df5;
+  box-shadow: inset 0 0 0 1.5px #ffad15;
+}
+.jointFire {
+  filter: drop-shadow(0 0 4px #ff6c1b5e);
+}
+
+.tripForm input {
+  width: 100%;
+}
+.matchSheet .trialHint {
+  padding: 0 0 4px;
+  text-align: center;
+  font-size: 13px;
+}
+.introMatch {
+  display: flex;
+  width: calc(100% - 36px);
+  gap: 13px;
+  margin: 8px 18px;
+  align-items: center;
+  padding: 14px 12px;
+  border-radius: 14px;
+  background: #2b2b2f;
+}
+.introMatch.selected {
+  background: #353023;
+  box-shadow: 0 0 0 1.5px var(--gold) inset;
+}
+.introMatch span:not(.tryFace, .avatar, .online) {
+  flex: 1;
+  min-width: 0;
+}
+.introMatch small,
+.introMatch em {
+  display: block;
+  font-size: 13px;
+  color: #bcbcc4;
+  margin-top: 3px;
+}
+.introMatch em {
+  color: #eeeef1;
+  font-size: 15px;
+  line-height: 1.3;
+  font-style: normal;
+  margin-top: 7px;
+  overflow-wrap: anywhere;
+}
+.introMatch .check {
+  flex: none;
+}
+.chatPrompt .spotChoice {
+  flex: 1 0 100%;
+  display: grid;
+  grid-template-columns: 1fr 20px;
+  text-align: left;
+  background: #313135;
+  color: #fff;
+  border-radius: 10px;
+  padding: 11px 13px;
+  align-items: center;
+}
+.spotChoice small {
+  color: #c1c1c9;
+  font-size: 13px;
+  margin-top: 3px;
+  font-weight: 400;
+}
+.spotChoice b {
+  font-size: 15px;
+  font-weight: 600;
+}
+.spotChoice .ic {
+  grid-column: 2;
+  grid-row: 1/3;
+  color: var(--gold);
+}
+
+.inboxHeader {
+  position: relative;
+  flex: none;
+}
+.askWingman {
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  position: absolute;
+  right: 52px;
+  top: 10px;
+  width: 43px;
+  height: 43px;
+  color: var(--gold);
+}
+.inboxHeader .askWingman {
+  right: 13px;
+}
+.browseHeader:has(.askWingman) .tabs {
+  gap: 19px;
+  padding-right: 87px;
+  padding-left: 8px;
+}
+.browseHeader:has(.askWingman) .tabs button {
+  font-size: 16px;
+}
+.askBox {
+  display: flex;
+  align-items: center;
+  margin: 0 20px 10px;
+  background: #333337;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 16px;
+}
+.askBox textarea {
+  flex: 1;
+  min-width: 0;
+  resize: none;
+  font-size: 17px;
+  line-height: 1.35;
+  background: none;
+  color: white;
+}
+.askSubmit {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #171717;
+}
+#askHint {
+  margin: 0 21px 16px;
+  color: #bdbdc3;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.askExample,
+.watchAgent {
+  display: flex;
+  width: 100%;
+  gap: 13px;
+  padding: 16px 22px;
+  align-items: center;
+  font-size: 16px;
+  line-height: 1.3;
+  border-top: 1px solid #ffffff13;
+}
+.askExample span {
+  flex: 1;
+}
+.askExample .ic:first-child,
+.watchAgent {
+  color: var(--gold);
+}
+.watchAgent {
+  font-size: 15px;
+}
+.wingSummary h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.wingSummary h2 small {
+  flex: none;
+  font-size: 14px;
+  color: var(--gold);
+  font-weight: 550;
+}
+.wingContact,
+.wingPick,
+.wingPhoto {
+  display: flex;
+  align-items: center;
+}
+.wingContact {
+  border-top: 1px solid #ffffff0e;
+}
+.wingContact.picked {
+  background: #ffcc0009;
+}
+.wingPhoto {
+  flex: none;
+  padding: 9px 12px 9px 20px;
+}
+.wingPick {
+  align-self: stretch;
+  flex: 1;
+  min-width: 0;
+  gap: 10px;
+  padding: 8px 21px 8px 0;
+  justify-content: space-between;
+}
+.wingPick b {
+  font-size: 16px;
+  font-weight: 600;
+}
+.wingPick small {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+  color: #b1b1ba;
+}
+.wingPick .check {
+  width: 23px;
+  height: 23px;
+  border-width: 2px;
+}
+.wingPick .check:not(.checked) {
+  border-color: #9999a1;
+}
+.wingDraft {
+  color: #c6c6c9;
+  font-size: 14px;
+}
+.wingDraft input {
+  display: block;
+  width: 100%;
+  background: #363639;
+  color: white;
+  border-radius: 12px;
+  padding: 13px;
+  margin: 8px 0 12px;
+  font-size: 17px;
+}
+.replyHint,
+.replyHint button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.replyHint {
+  margin: 8px 17px 0;
+  flex: none;
+  border-radius: 15px;
+  background: #272625;
+}
+.replyHint button:first-child {
+  padding: 11px 0 11px 14px;
+  line-height: 1.28;
+  flex: 1;
+  font-size: 14px;
+  color: #ededf0;
+}
+.replyHint button:first-child .ic {
+  color: var(--gold);
+}
+.replyHint button:last-child {
+  color: var(--gray);
+  padding: 13px;
+}
+
+.sameProfile {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 16px 0 4px;
+  padding: 11px 14px;
+  border-radius: 14px;
+  background: #23201b;
+  text-align: left;
+  color: #a7a6aa;
+}
+.sameProfile span {
+  flex: 1;
+}
+.sameProfile b,
+.sameProfile > .ic:first-child {
+  color: var(--gold);
+  font-size: 14px;
+}
+.sameProfile small {
+  display: block;
+  color: var(--ink);
+  margin-top: 3px;
+  font-size: 15px;
+}
+/* Keep the first private context row above the fixed composer. */
+.profileScroll:has(.fitReason, .sameProfile) .portraitStage {
+  height: clamp(410px, calc(100% - 340px), 715px);
+}
+.introMatch.selected,
+.introMatch.selected b {
+  color: var(--ink);
+}
+.stickyFilters .pairBar {
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+.chatPrompt:has([data-do^='sameMessage']) button:not(.promptSkip) {
+  text-align: left;
+}
+
+.introInbox,
+.sameInbox {
+  padding: 13px 0 9px;
+  background: linear-gradient(180deg, #25170a 0%, #110d09 55%, #080706 100%);
+  border-bottom: 1px solid #372618;
+}
+.introInbox {
+  background: #141311;
+}
+.sameHeading,
+.sameHeading b,
+.samePick {
+  display: flex;
+  align-items: center;
+}
+.sameHeading {
+  padding: 0 17px;
+  justify-content: space-between;
+  min-height: 36px;
+}
+.sameHeading b {
+  gap: 8px;
+  font-size: 20px;
+}
+.sameHeading .ic {
+  color: var(--gold);
+}
+.sameHeading button {
+  min-height: 38px;
+  font-size: 15px;
+}
+.sameInbox p {
+  margin: 0 17px 9px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: #cdcac7;
+}
+.sameInbox .thread {
+  gap: 11px;
+}
+.samePick {
+  justify-content: center;
+  gap: 5px;
+  height: 42px;
+  min-width: 75px;
+  padding: 0 11px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 24px;
+  color: var(--gold);
+  background: #342816;
+}
+.otherChats {
+  padding: 17px 17px 7px;
+  font-size: 17px;
+  color: var(--ink);
+}
+.laterSheet .slot.picked {
+  box-shadow: inset 0 0 0 1.5px var(--gold);
+  background: #383329;
+}
+.laterSheet .slots.demoCue {
+  outline-offset: 4px;
+}
+
+/* A bright, stationary target remains when Reduce Motion is on. Keep the
+   rail's original layout while making room above and below for its halo. */
+.stickyFilters
+  .rail:has(
+    [data-do='later'],
+    [data-do='sameInbox'],
+    [data-do='trip'],
+    [data-do='pair'],
+    [data-do='reverse']
+  ) {
+  height: 56px;
+  padding-block: 12px;
+  margin-block: -12px;
+}
+.laterSheet .slots {
+  border-radius: 12px;
+}
+.pairSample {
+  border-radius: 15px;
+  margin: 5px 20px;
+  padding: 12px 13px;
+  width: calc(100% - 40px);
+  background: #342314;
+}
+.pairSample b,
+.pairBar .pairReply small {
+  color: #ffb050;
+}
+.pairBar .pairReply small {
+  font-weight: 600;
+}
+.pairBar button:first-child {
+  min-width: 0;
+}
+.pairBar button:first-child > span:last-child {
+  min-width: 0;
+}
+.pairBar small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.jointMark.checking {
+  color: #ffb050;
+  font-size: 14px;
+}
+.partnerChoice {
+  top: 9px;
+  right: 9px;
+}
+.trialChat button,
+.samePick,
+.partnerChoice,
+.askWingman,
+.pickTogether,
+.stickyFilters .rail .chip.demoCue:not(.selected) {
+  background: linear-gradient(120deg, #ffb22e, #ff8517);
+  color: #170c02;
+  font-weight: 680;
+}
+.trialChat button {
+  min-height: 39px;
+}
+.trialChat button .ic,
+.pickTogether .ic,
+.samePick .ic {
+  color: currentColor;
+}
+:is(
+  .trialChat button,
+  .samePick,
+  .partnerChoice,
+  .pickTogether,
+  .askWingman,
+  .pairSample,
+  .demoCue,
+  .replyHint,
+  .chatPrompt,
+  .fitReason,
+  .stickyFilters
+    .chip:is(
+      [data-do='later'],
+      [data-do='pair'],
+      [data-do='sameInbox'],
+      [data-do='reverse'],
+      [data-do='trip']
+    )
+) {
+  outline: 2px solid #ff931f;
+  outline-offset: -2px;
+  box-shadow: 0 0 9px 1px #ff79005e;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .demoCue,
+  .trialChat button,
+  .samePick,
+  .partnerChoice,
+  .pickTogether,
+  .askWingman,
+  .pairSample,
+  .replyHint,
+  .chatPrompt,
+  .fitReason {
+    animation: demoPulse 1.65s ease-in-out 3;
+  }
+  @keyframes demoPulse {
+    0%,
+    100% {
+      outline-color: #ff9b2d;
+      box-shadow:
+        0 0 0 1px #ff820066,
+        0 0 9px 1px #ff780073;
+    }
+    48% {
+      outline-color: #ffcb70;
+      box-shadow:
+        0 0 0 5px #ff891f64,
+        0 0 22px 4px #ff6a00ba;
+    }
+  }
+}
+
+.askBox:focus-within {
+  box-shadow: inset 0 0 0 1.5px var(--gold);
+}
+.askBox:has([aria-invalid]) + #askHint {
+  color: #ffaf64;
+}
+.askSheet .sheetbody {
+  padding-bottom: 18px;
+}
+
+/* An inline pointer leaves Browse tappable, even at the smallest phone size. */
+.labButton.welcome {
+  border-radius: 50%;
+  color: #171005;
+  background: #fc0;
+  box-shadow: 0 0 15px #ff950078;
+}
+.labsHint {
+  margin: 8px 12px 12px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #fc0;
+  border-radius: 15px;
+  color: #18130a;
+}
+.labsHint::before {
+  content: '';
+  position: absolute;
+  right: 13px;
+  top: -6px;
+  width: 13px;
+  height: 13px;
+  background: inherit;
+  transform: rotate(45deg);
+  border-radius: 2px;
+  pointer-events: none;
+}
+.labsHint button:first-child {
+  padding: 13px 0 13px 16px;
+  flex: 1;
+  color: inherit;
+}
+.labsHint b,
+.labsHint span {
+  display: block;
+  text-align: left;
+}
+.labsHint b {
+  font-size: 17px;
+  font-weight: 700;
+}
+.labsHint span {
+  margin-top: 2px;
+  font-size: 14px;
+  line-height: 1.3;
+}
+.labsHint .icon {
+  flex: none;
+  width: 44px;
+  height: 48px;
+  color: inherit;
+}
