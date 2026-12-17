@@ -1,6 +1,6 @@
 # Working with Grindr Playground
 
-Read [README.md](README.md) first. It explains the user problems, the seven experiments, and the measures behind them. [SETUP.md](SETUP.md) is the runbook. Use [the walkthrough](docs/Experiments.md) to demonstrate a feature and [the research](docs/Research.md) to explain its rationale.
+Read [README.md](README.md) first. The [one-page summary](docs/Executive-summary.pdf) is the quickest overview for a reviewer. It explains the user problems, the seven experiments, and the measures behind them. [SETUP.md](SETUP.md) is the runbook. Use [the walkthrough](docs/Experiments.md) to demonstrate a feature and [the research](docs/Research.md) to explain its rationale.
 
 ## Run and verify
 

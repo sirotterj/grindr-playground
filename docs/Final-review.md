@@ -26,6 +26,10 @@ Three independent agent reviews used five fictional perspectives. These were usa
 | Recovery | An exclusive lock at launch preserved the existing session. Separate checks covered write contention, simulated disk-full retries, migration and clean installation. |
 | Bundle | Both Simulator build paths use the same app icon. The Xcode Release build and Mac build check their signatures. The reinstall test compares the installed Web directory byte for byte. |
 
+## Clean checkout
+
+We launched `./setup.sh --ios` from a fresh Git clone in a directory with a space in its name. The normal launcher built, signed and opened the app on an iPhone 17 Pro Max Simulator. The separate reinstall check compared the installed Web directory byte for byte and checked the app icon. The checkout stayed clean. A separate media audit decoded all 1,155 frames in the six videos.
+
 ## Limits
 
 The app simulates replies, search, placement, purchasing and account settings. Test runs verify state transitions and layout. They do not demonstrate a commercial lift, recipient comfort, model quality or exact parity with every version of Grindr. The research and product briefs describe how to evaluate those questions.

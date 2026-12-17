@@ -1,6 +1,14 @@
 # Local setup
 
-Open the project folder in Claude Code or another coding agent on a Mac. Xcode supplies the iPhone Simulator. The agent can run the setup and explain the demo.
+Open the project folder in Claude Code or another coding agent on a Mac. Xcode supplies the iPhone Simulator. If starting from a link, first run these commands in a folder where you keep projects.
+
+```sh
+git clone https://github.com/sirotterj/grindr-playground.git
+cd grindr-playground
+./setup.sh --ios
+```
+
+If the agent already has the repository open, give it this request.
 
 > Read README.md, AGENTS.md and SETUP.md. Explain the seven working use cases. Run ./setup.sh --ios and confirm the demo opens to Browse. Point out Labs at the top right and walk me through Same Page and Later. Preserve my session.
 

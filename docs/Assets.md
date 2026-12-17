@@ -9,6 +9,8 @@ OpenAI image generation produced fictional adult portraits. Higgsfield generated
 - The double flame for a joint Tap is a separate vector symbol. The ordinary flame art and 96-frame Tap motion strip are isolated interaction artwork derived from the supplied reference. The [mask](https://cdn.prod.website-files.com/641dc6058ca7b72a1422b5d7/651ddebd6b42b70beecc1365_a0bd31a437df19d7757f3b6fd5ab21c3_phone-logo.svg) comes from Grindr’s public brand assets. The iPhone Home Screen icon combines the mask and an orange Labs badge. Both iOS build paths compile `Native/Assets.xcassets`. The interface prefers the Apple system font and bundles DM Sans under the [SIL Open Font License](dmsans-OFL.txt).
 - The Woodwork placement is a local advertising concept. The GIPHY-style picker searches an offline sample. Neither connects to an ad or media service.
 
+The three README screenshots come from the Simulator test account. They show the first-launch tip, a mutual choice and an editable invitation. The [executive summary](Executive-summary.pdf) links directly to the repository and lists the launch requirements.
+
 ## Map data
 
 The bundled `Web/data/nyc.js` is derived from [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/) using [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The map database is available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The dark styling, heat areas, pins and fictional activity are rendered locally.

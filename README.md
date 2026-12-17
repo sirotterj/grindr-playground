@@ -2,13 +2,19 @@
 
 **Can a better first message lead to a real plan?** This independent [Ski Hacker House](https://hackerhouse.grindr.com/) prototype puts seven experiments inside a working recreation of Grindr’s Browse, profiles, maps and messaging. It runs locally in Apple’s iPhone Simulator. Every person and conversation is fictional.
 
-[Run the app](SETUP.md) · [Research](docs/Research.md) · [Product briefs](docs/prds/README.md) · [How it was built](docs/How-this-was-built.md) · [Test results](docs/Final-review.md)
+[Executive summary (PDF)](docs/Executive-summary.pdf) · [Run the app](SETUP.md) · [Research](docs/Research.md) · [Product briefs](docs/prds/README.md) · [How it was built](docs/How-this-was-built.md) · [Test results](docs/Final-review.md)
+
+<p align="center">
+  <img src="docs/screens/first-launch.png" width="30%" alt="Browse on first launch with a tip pointing to the Labs flask" />
+  <img src="docs/screens/match.png" width="30%" alt="Same Page reveals that both people want a date" />
+  <img src="docs/screens/later.png" width="30%" alt="Later drafts an invitation for a time both people are free" />
+</p>
 
 ## Ask an agent to launch it
 
 Give an agent with access to this repository the following instruction on a Mac with Xcode, an iOS 17+ iPhone Simulator and Python 3.9+.
 
-> Open the repository and read AGENTS.md and SETUP.md. Run `./setup.sh --ios` from its root. Verify Browse opens in the iPhone Simulator. Show me the Labs flask at top right and walk me through Same Page and Later. Keep any existing demo session.
+> Open https://github.com/sirotterj/grindr-playground and clone it if needed. Read AGENTS.md and SETUP.md. Run `./setup.sh --ios` from its root. Verify Browse opens in the iPhone Simulator. Show me the Labs flask at top right and walk me through Same Page and Later. Keep any existing demo session.
 
 The launcher verifies the bundled data and media, compiles the app, boots an iPhone Simulator, installs the app and opens it. [Setup and troubleshooting](SETUP.md) covers the Mac build and automated checks.
 
